@@ -1,0 +1,4 @@
+Уникум@▒▒▒▒▒▒-▒▒ ~
+$ man
+What manual page do you want?
+For example, try 'man man'.
